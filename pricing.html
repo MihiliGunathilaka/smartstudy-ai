@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing — SmartStudy AI</title>
+  <meta name="description" content="Simple, transparent pricing for SmartStudy AI. Free plan available. Upgrade for unlimited AI tutoring, advanced analytics, and more." />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">
+      <div class="nav__logo-icon">🧠</div>
+      SmartStudy<span class="text-gradient">AI</span>
+    </a>
+    <div class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav__cta">
+      <a href="pricing.html" class="btn btn-secondary btn-sm">View Plans</a>
+      <a href="contact.html" class="btn btn-primary btn-sm">Contact Us →</a>
+    </div>
+    <div class="nav__hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="features.html">Features</a>
+  <a href="how-it-works.html">How It Works</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-cta">
+    <a href="pricing.html" class="btn btn-secondary" style="justify-content:center">View Plans</a>
+    <a href="contact.html" class="btn btn-primary" style="justify-content:center">Contact Us →</a>
+  </div>
+</div>
+
+<header class="page-header">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Pricing</span>
+    </div>
+    <div class="section-tag">Transparent Pricing</div>
+    <h1 class="section-title">Simple plans for every<br /><span class="text-gradient">student's needs</span></h1>
+    <p class="section-subtitle">Start free, upgrade when you're ready. No hidden fees, cancel anytime.</p>
+
+    <!-- Billing toggle -->
+    <div class="pricing-toggle">
+      <span class="pricing-toggle__label">Monthly</span>
+      <div class="toggle-switch" id="billingToggle" role="switch" aria-checked="false">
+        <div class="toggle-knob"></div>
+      </div>
+      <span class="pricing-toggle__label">Annual</span>
+      <span class="pricing-save-badge">Save 20%</span>
+    </div>
+  </div>
+</header>
+
+<!-- ══ PRICING CARDS ══════════════════════════════════════════ -->
+<section class="section-py">
+  <div class="container">
+    <div class="pricing-grid">
+
+      <!-- Starter -->
+      <div class="pricing-card reveal reveal-delay-1">
+        <div class="pricing-plan-name">Starter</div>
+        <div class="pricing-price"><sup>$</sup><span data-price-key="starter">0</span></div>
+        <div class="pricing-period" data-period>/month</div>
+        <p style="font-size:.88rem;color:var(--clr-text-muted);margin-bottom:20px;">Perfect for students just getting started with AI-assisted studying.</p>
+        <a href="contact.html" class="btn btn-secondary" style="width:100%;justify-content:center;">Get Started Free</a>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>20 AI tutor questions per day</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Basic study planner (1 subject)</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>50 flashcards</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Basic performance dashboard</span>
+          </li>
+          <li class="pricing-feature pricing-feature--disabled">
+            <span class="pricing-feature-icon">✗</span>
+            <span>Advanced analytics</span>
+          </li>
+          <li class="pricing-feature pricing-feature--disabled">
+            <span class="pricing-feature-icon">✗</span>
+            <span>Essay assistant</span>
+          </li>
+          <li class="pricing-feature pricing-feature--disabled">
+            <span class="pricing-feature-icon">✗</span>
+            <span>Unlimited subjects</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Pro — Popular -->
+      <div class="pricing-card pricing-card--popular reveal reveal-delay-2">
+        <div class="popular-badge">⭐ Most Popular</div>
+        <div class="pricing-plan-name">Pro</div>
+        <div class="pricing-price"><sup>$</sup><span data-price-key="pro">19</span></div>
+        <div class="pricing-period" data-period>/month</div>
+        <p style="font-size:.88rem;color:rgba(255,255,255,.7);margin-bottom:20px;">For serious students who want the full SmartStudy AI experience.</p>
+        <a href="contact.html" class="btn btn-white" style="width:100%;justify-content:center;">Start Pro Trial</a>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Unlimited AI tutor questions</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Smart study planner (unlimited subjects)</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Unlimited AI flashcards</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Advanced analytics dashboard</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Essay assistant (5 per month)</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Adaptive quizzes &amp; mock exams</span>
+          </li>
+          <li class="pricing-feature pricing-feature--disabled">
+            <span class="pricing-feature-icon">✗</span>
+            <span>Team &amp; group features</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Team -->
+      <div class="pricing-card reveal reveal-delay-3">
+        <div class="pricing-plan-name">Team</div>
+        <div class="pricing-price"><sup>$</sup><span data-price-key="team">49</span></div>
+        <div class="pricing-period" data-period>/month</div>
+        <p style="font-size:.88rem;color:var(--clr-text-muted);margin-bottom:20px;">For study groups, tutors, and institutions. Up to 10 members.</p>
+        <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Contact Us</a>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Everything in Pro</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Up to 10 team members</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Shared study groups &amp; rooms</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Team progress leaderboard</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Unlimited essay assistant</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Priority support &amp; onboarding</span>
+          </li>
+          <li class="pricing-feature">
+            <span class="pricing-feature-icon">✓</span>
+            <span>Admin dashboard &amp; reporting</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Guarantee -->
+    <div style="text-align:center;margin-top:48px;" class="reveal">
+      <div style="display:inline-flex;align-items:center;gap:12px;background:var(--clr-surface);border:1px solid var(--clr-border);border-radius:var(--radius-full);padding:12px 28px;box-shadow:var(--shadow-sm);">
+        <span style="font-size:1.4rem;">🛡️</span>
+        <span style="font-size:.9rem;font-weight:600;color:var(--clr-text-primary);">14-day money-back guarantee · No questions asked</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ COMPARISON TABLE ═══════════════════════════════════════ -->
+<section class="section-py" style="background:var(--clr-surface);">
+  <div class="container">
+    <div style="text-align:center;" class="reveal">
+      <div class="section-tag">Full Comparison</div>
+      <h2 class="section-title">Compare all <span class="text-gradient">features</span></h2>
+    </div>
+
+    <div style="overflow-x:auto;margin-top:48px;" class="reveal">
+      <table style="width:100%;border-collapse:collapse;font-size:.9rem;">
+        <thead>
+          <tr>
+            <th style="text-align:left;padding:16px 20px;font-family:var(--font-display);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--clr-text-muted);border-bottom:2px solid var(--clr-border);">Feature</th>
+            <th style="text-align:center;padding:16px 20px;font-family:var(--font-display);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--clr-text-muted);border-bottom:2px solid var(--clr-border);">Starter</th>
+            <th style="text-align:center;padding:16px 20px;font-family:var(--font-display);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--clr-purple-600);border-bottom:2px solid var(--clr-purple-200);background:var(--clr-purple-50);">Pro ⭐</th>
+            <th style="text-align:center;padding:16px 20px;font-family:var(--font-display);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--clr-text-muted);border-bottom:2px solid var(--clr-border);">Team</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--clr-border);">
+            <td style="padding:14px 20px;font-weight:500;">AI Tutor Questions</td>
+            <td style="text-align:center;padding:14px 20px;color:var(--clr-text-muted);">20/day</td>
+            <td style="text-align:center;padding:14px 20px;background:var(--clr-purple-50);color:var(--clr-purple-700);font-weight:600;">Unlimited</td>
+            <td style="text-align:center;padding:14px 20px;color:var(--clr-purple-700);font-weight:600;">Unlimited</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--clr-border);">
+            <td style="padding:14px 20px;font-weight:500;">Study Planner</td>
+            <td style="text-align:center;padding:14px 20px;color:var(--clr-text-muted);">1 subject</td>
+            <td style="text-align:center;padding:14px 20px;background:var(--clr-purple-50);color:var(--clr-purple-700);font-weight:600;">Unlimited</td>
+            <td style="text-align:center;padding:14px 20px;color:var(--clr-purple-700);font-weight:600;">Unlimited</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--clr-border);">
+            <td style="padding:14px 20px;font-weight:500;">AI Flashcards</td>
+            <td style="text-align:center;padding:14px 20px;color:var(--clr-text-muted);">50 cards</td>
+            <td style="text-align:center;padding:14px 20px;background:var(--clr-purple-50);color:var(--clr-purple-700);font-weight:600;">Unlimited</td>
+            <td style="text-align:center;padding:14px 20px;color:var(--clr-purple-700);font-weight:600;">Unlimited</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--clr-border);">
+            <td style="padding:14px 20px;font-weight:500;">Advanced Analytics</td>
+            <td style="text-align:center;padding:14px 20px;">❌</td>
+            <td style="text-align:center;padding:14px 20px;background:var(--clr-purple-50);">✅</td>
+            <td style="text-align:center;padding:14px 20px;">✅</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--clr-border);">
+            <td style="padding:14px 20px;font-weight:500;">Essay Assistant</td>
+            <td style="text-align:center;padding:14px 20px;">❌</td>
+            <td style="text-align:center;padding:14px 20px;background:var(--clr-purple-50);">5/month</td>
+            <td style="text-align:center;padding:14px 20px;color:var(--clr-purple-700);font-weight:600;">Unlimited</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--clr-border);">
+            <td style="padding:14px 20px;font-weight:500;">Adaptive Quizzes</td>
+            <td style="text-align:center;padding:14px 20px;">Basic</td>
+            <td style="text-align:center;padding:14px 20px;background:var(--clr-purple-50);color:var(--clr-purple-700);font-weight:600;">Advanced</td>
+            <td style="text-align:center;padding:14px 20px;color:var(--clr-purple-700);font-weight:600;">Advanced</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--clr-border);">
+            <td style="padding:14px 20px;font-weight:500;">Team &amp; Group Features</td>
+            <td style="text-align:center;padding:14px 20px;">❌</td>
+            <td style="text-align:center;padding:14px 20px;background:var(--clr-purple-50);">❌</td>
+            <td style="text-align:center;padding:14px 20px;">✅ (10 members)</td>
+          </tr>
+          <tr>
+            <td style="padding:14px 20px;font-weight:500;">Priority Support</td>
+            <td style="text-align:center;padding:14px 20px;color:var(--clr-text-muted);">Community</td>
+            <td style="text-align:center;padding:14px 20px;background:var(--clr-purple-50);">Email</td>
+            <td style="text-align:center;padding:14px 20px;color:var(--clr-purple-700);font-weight:600;">Priority + Call</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section-py testimonials-section">
+  <div class="container">
+    <div style="text-align:center;" class="reveal">
+      <div class="section-tag">Student Love</div>
+      <h2 class="section-title">Worth every <span class="text-gradient">rupee</span></h2>
+    </div>
+
+    <div class="testimonials-grid" style="margin-top:60px;">
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"The Pro plan is honestly cheaper than one extra tutoring class and it's available 24/7. Best investment I've made for my A/Ls."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">DW</div>
+          <div>
+            <div class="testimonial-name">Dinuka Wijesuriya</div>
+            <div class="testimonial-role">A/L Student, Colombo</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"We use the Team plan for our study group of 8 people. The shared flashcards and group quizzes feature is phenomenal."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">SK</div>
+          <div>
+            <div class="testimonial-name">Sachini Kumari</div>
+            <div class="testimonial-role">2nd Year, University of Colombo</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-3">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Started with the free plan, upgraded to Pro after the first week. The unlimited AI tutor alone makes it worth it."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">TJ</div>
+          <div>
+            <div class="testimonial-name">Tharuka Jayasekara</div>
+            <div class="testimonial-role">IT Student, SLIIT</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section-py cta-section">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <h2 class="cta-title">Start for free,<br />upgrade when ready</h2>
+      <p class="cta-subtitle">No credit card needed for Starter. 14-day money-back guarantee on paid plans.</p>
+      <div class="cta-actions">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfuFZ5UdF0YpDyvMUktOPwowwC7ZbtonsK47sfW70V6HXu8rQ/viewform?usp=dialog" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-lg">Get Student Discount →</a>
+        <a href="contact.html" class="btn btn-outline-white btn-lg">Talk to Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="nav__logo" style="color:white;">
+          <div class="nav__logo-icon">🧠</div>
+          SmartStudy<span style="background:linear-gradient(135deg,var(--clr-purple-300),var(--clr-accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">AI</span>
+        </a>
+        <p class="footer__brand-desc">
+          Empowering students with AI-driven learning tools that adapt to your unique needs. Built for academic excellence.
+        </p>
+        <div class="footer__social">
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Twitter">𝕏</a>
+          <a href="https://lk.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">in</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">📷</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Pages</div>
+        <div class="footer__links">
+          <a href="index.html">Home</a>
+          <a href="features.html">Features</a>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Resources</div>
+        <div class="footer__links">
+          <a href="https://www.restorationhope.net/blog?gad_source=1&gad_campaignid=22654647057&gbraid=0AAAAAB3C1VVCShKjt32rnHMgH0hyaTfsV&gclid=Cj0KCQiAk6rNBhCxARIsAN5mQLuxzwXx4abtOYsslKzL-7it-gVX1XCjRYu9UKlyXtNBaruCeS5JnrcaAiqwEALw_wcB" target="_blank" rel="noopener noreferrer">Blog</a>
+          <a href="https://www.coursera.org/in/articles/study-habits?utm_medium=sem&utm_source=gg&utm_campaign=b2c_apac_x_multi_ftcof_career-academy_cx_dr_bau_gg_pmax_gc_s2-v2_all_m_hyb_25-08_desktop&campaignid=22914406262&adgroupid=&device=c&keyword=&matchtype=&network=x&devicemodel=&creativeid=&assetgroupid=6603288642&targetid=&extensionid=&placement=&gad_source=1&gad_campaignid=22918548145&gbraid=0AAAAADdKX6bJq2gdAyQ6EhnCXM7-skEqu&gclid=Cj0KCQiAk6rNBhCxARIsAN5mQLslegXT8gJos9cR6_B2E8eZzjDLtpDn6DCZRj4yOD3pj_9l_ySWjksaAqRtEALw_wcB" target="_blank" rel="noopener noreferrer">Study Tips</a>
+          <a href="https://en.wikipedia.org/wiki/Documentation" target="_blank" rel="noopener noreferrer">Documentation</a>
+          <a href="https://aistudio.google.com/welcome?utm_source=google&utm_medium=cpc&utm_campaign=Cloud-SS-DR-AIS-FY26-global-gsem-1713578&utm_content=text-ad&utm_term=KW_ai%20api&gad_source=1&gad_campaignid=23417416052&gbraid=0AAAAACn9t65V4E3yZxX2u9xc38O0gjsm1&gclid=Cj0KCQiAk6rNBhCxARIsAN5mQLuuKOX1sQGxhqaQm5ZRhOhnSGyeHC0w2ttMPby3Wg15gWqepoj7UD0aAiJVEALw_wcB" target="_blank" rel="noopener noreferrer">API Access</a>
+          <a href="https://www.accio.com/c/lf3t89u3ignh81w1yqki?src=p_GoogleSearch_web" target="_blank" rel="noopener noreferrer">Affiliates</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Company</div>
+        <div class="footer__links">
+          <a href="contact.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html">Careers</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2025 SmartStudy AI · Mihili Gunathilaka · All rights reserved.</span>
+      <div class="footer__bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

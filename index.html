@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartStudy AI — Study Smarter, Not Harder</title>
+  <meta name="description" content="SmartStudy AI is your intelligent study companion powered by cutting-edge artificial intelligence. Personalized learning, instant answers, and smart revision tools." />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX'); // ← Replace with your actual GA4 Measurement ID
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>" />
+
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══ NAVIGATION ══════════════════════════════════════════════ -->
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">
+      <div class="nav__logo-icon">🧠</div>
+      SmartStudy<span class="text-gradient">AI</span>
+    </a>
+
+    <div class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="nav__cta">
+      <a href="pricing.html" class="btn btn-secondary btn-sm">View Plans</a>
+      <a href="contact.html" class="btn btn-primary btn-sm">Contact Us →</a>
+    </div>
+
+    <div class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="features.html">Features</a>
+  <a href="how-it-works.html">How It Works</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-cta">
+    <a href="pricing.html" class="btn btn-secondary" style="justify-content:center">View Plans</a>
+    <a href="contact.html" class="btn btn-primary" style="justify-content:center">Contact Us →</a>
+  </div>
+</div>
+
+<!-- ══ HERO ════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero__bg">
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+  </div>
+
+  <div class="container">
+    <div class="hero__grid">
+      <!-- Left: Copy -->
+      <div class="hero__copy">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Now Available for All University Students
+        </div>
+
+        <h1 class="hero__title">
+          Learn Faster with<br />
+          <span class="text-gradient">AI-Powered</span><br />
+          Study Intelligence
+        </h1>
+
+        <p class="hero__desc">
+          SmartStudy AI transforms the way you learn — with personalized study plans, 
+          instant AI tutoring, smart flashcards, and real-time progress analytics. 
+          Your academic success starts here.
+        </p>
+
+        <div class="hero__actions">
+          <a href="pricing.html" class="btn btn-primary btn-lg">
+            Start for Free →
+          </a>
+          <a href="how-it-works.html" class="btn btn-secondary btn-lg">
+            ▶ See How It Works
+          </a>
+        </div>
+
+        <div class="hero__stats">
+          <div>
+            <div class="hero__stat-num" data-counter="15" data-suffix="K+">0</div>
+            <div class="hero__stat-label">Active Students</div>
+          </div>
+          <div>
+            <div class="hero__stat-num" data-counter="4.9" data-suffix="★">0</div>
+            <div class="hero__stat-label">Average Rating</div>
+          </div>
+          <div>
+            <div class="hero__stat-num" data-counter="94" data-suffix="%">0</div>
+            <div class="hero__stat-label">Grade Improvement</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Visual -->
+      <div class="hero__visual">
+        <div class="hero__card-main">
+          <div class="hero__ai-chat">
+            <div style="font-family:var(--font-display);font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--clr-text-muted);margin-bottom:8px;">AI Tutor Session</div>
+            <div class="chat-msg chat-msg--user">
+              <div class="chat-avatar chat-avatar--user">Y</div>
+              <div class="chat-bubble chat-bubble--user">Can you explain the concept of neural networks?</div>
+            </div>
+            <div class="chat-msg chat-msg--ai">
+              <div class="chat-avatar chat-avatar--ai">🧠</div>
+              <div class="chat-bubble chat-bubble--ai">Neural networks are computing systems inspired by biological brains. They consist of layers of interconnected nodes that process data and learn patterns...</div>
+            </div>
+            <div class="chat-msg chat-msg--ai">
+              <div class="chat-avatar chat-avatar--ai">🧠</div>
+              <div class="chat-bubble chat-bubble--ai">
+                <strong>Key Layers:</strong><br/>
+                🔵 Input Layer → receives data<br/>
+                🟣 Hidden Layers → find patterns<br/>
+                🟢 Output Layer → produces result
+              </div>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center;margin-top:4px;">
+              <div style="flex:1;background:var(--clr-bg);border:1.5px solid var(--clr-border);border-radius:var(--radius-full);padding:10px 16px;font-size:.82rem;color:var(--clr-text-muted);">Ask anything...</div>
+              <button style="width:36px;height:36px;background:linear-gradient(135deg,var(--clr-purple-500),var(--clr-accent));border:none;border-radius:var(--radius-full);color:white;cursor:pointer;font-size:1rem;display:grid;place-items:center;">→</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating cards -->
+        <div class="floating-card floating-card--1">
+          📈 <span>+23% this week</span>
+        </div>
+        <div class="floating-card floating-card--2">
+          🎯 <span>Study streak: 14 days</span>
+        </div>
+        <div class="floating-card floating-card--3">
+          ✅ <span>42 flashcards mastered</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TRUST BAR ═══════════════════════════════════════════════ -->
+<section class="trust-bar">
+  <div class="container">
+    <p class="trust-bar__label">Trusted by students at leading institutions</p>
+    <div class="trust-bar__logos">
+      <a href="https://www.iit.ac.lk" target="_blank" rel="noopener noreferrer" class="trust-logo">IIT Sri Lanka</a>
+      <a href="https://cmb.ac.lk/" target="_blank" rel="noopener noreferrer" class="trust-logo">University of Colombo</a>
+      <a href="https://www.sliit.lk" target="_blank" rel="noopener noreferrer" class="trust-logo">SLIIT</a>
+      <a href="https://www.nsbm.ac.lk" target="_blank" rel="noopener noreferrer" class="trust-logo">NSBM</a>
+      <a href="https://www.mrt.ac.lk" target="_blank" rel="noopener noreferrer" class="trust-logo">University of Moratuwa</a>
+      <a href="https://www.anc.ac.lk" target="_blank" rel="noopener noreferrer" class="trust-logo">ANC</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURES OVERVIEW ═══════════════════════════════════════ -->
+<section class="section-py">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <div class="section-tag">Core Features</div>
+      <h2 class="section-title">Everything you need to<br /><span class="text-gradient">ace your exams</span></h2>
+      <p class="section-subtitle" style="margin:16px auto 0;">
+        A complete AI-driven study ecosystem designed to adapt to your learning style, pace, and goals.
+      </p>
+    </div>
+
+    <div class="features-grid" style="margin-top:60px;">
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-icon">🤖</div>
+        <h3 class="feature-title">AI Tutor</h3>
+        <p class="feature-desc">Get instant, detailed answers to any academic question. Your personal AI tutor available 24/7, across all subjects.</p>
+        <a href="features.html" style="display:inline-flex;align-items:center;gap:6px;color:var(--clr-purple-500);font-weight:600;font-size:.85rem;margin-top:16px;">Learn more →</a>
+      </div>
+
+      <div class="feature-card feature-card--featured reveal reveal-delay-2">
+        <div class="feature-icon">📊</div>
+        <h3 class="feature-title">Smart Analytics</h3>
+        <p class="feature-desc">Track your progress with detailed performance insights. Identify weak areas and optimize your study sessions intelligently.</p>
+        <a href="features.html" style="display:inline-flex;align-items:center;gap:6px;color:rgba(255,255,255,.8);font-weight:600;font-size:.85rem;margin-top:16px;">Learn more →</a>
+      </div>
+
+      <div class="feature-card reveal reveal-delay-3">
+        <div class="feature-icon">🗂️</div>
+        <h3 class="feature-title">Smart Flashcards</h3>
+        <p class="feature-desc">AI-generated flashcards using spaced repetition algorithms to maximize retention with minimum effort.</p>
+        <a href="features.html" style="display:inline-flex;align-items:center;gap:6px;color:var(--clr-purple-500);font-weight:600;font-size:.85rem;margin-top:16px;">Learn more →</a>
+      </div>
+
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-icon">📅</div>
+        <h3 class="feature-title">Study Planner</h3>
+        <p class="feature-desc">AI builds a personalized study schedule based on your exams, goals, and available time — automatically adjusted as you progress.</p>
+        <a href="features.html" style="display:inline-flex;align-items:center;gap:6px;color:var(--clr-purple-500);font-weight:600;font-size:.85rem;margin-top:16px;">Learn more →</a>
+      </div>
+
+      <div class="feature-card reveal reveal-delay-2">
+        <div class="feature-icon">📝</div>
+        <h3 class="feature-title">Essay Assistant</h3>
+        <p class="feature-desc">Get real-time writing feedback, structure suggestions, and grammar improvements powered by advanced language AI.</p>
+        <a href="features.html" style="display:inline-flex;align-items:center;gap:6px;color:var(--clr-purple-500);font-weight:600;font-size:.85rem;margin-top:16px;">Learn more →</a>
+      </div>
+
+      <div class="feature-card reveal reveal-delay-3">
+        <div class="feature-icon">🧩</div>
+        <h3 class="feature-title">Practice Quizzes</h3>
+        <p class="feature-desc">Auto-generated quizzes from your study materials, adapting difficulty in real-time based on your performance.</p>
+        <a href="features.html" style="display:inline-flex;align-items:center;gap:6px;color:var(--clr-purple-500);font-weight:600;font-size:.85rem;margin-top:16px;">Learn more →</a>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:48px;" class="reveal">
+      <a href="features.html" class="btn btn-secondary">Explore All Features →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS ═══════════════════════════════════════════════════ -->
+<section class="section-py stats-section">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <div class="section-tag">By the Numbers</div>
+      <h2 class="section-title">Results that speak <span class="text-gradient">for themselves</span></h2>
+    </div>
+
+    <div class="stats-grid reveal">
+      <div class="stat-item">
+        <div class="stat-num" data-counter="15000" data-suffix="+">0</div>
+        <div class="stat-label">Active Learners</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-counter="94" data-suffix="%">0</div>
+        <div class="stat-label">Grade Improvement Rate</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-counter="2400000" data-suffix="+">0</div>
+        <div class="stat-label">Questions Answered</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-counter="4.9" data-suffix="★">0</div>
+        <div class="stat-label">Average User Rating</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ════════════════════════════════════════════ -->
+<section class="section-py testimonials-section">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <div class="section-tag">Student Reviews</div>
+      <h2 class="section-title">Loved by students <span class="text-gradient">worldwide</span></h2>
+      <p class="section-subtitle" style="margin:16px auto 0;">Join thousands of students who transformed their academic performance with SmartStudy AI.</p>
+    </div>
+
+    <div class="testimonials-grid" style="margin-top:60px;">
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"SmartStudy AI completely changed how I prepare for exams. The AI tutor explains things better than most of my professors and I'm always available when I need help."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AP</div>
+          <div>
+            <div class="testimonial-name">Ashan Perera</div>
+            <div class="testimonial-role">CS Student, IIT Sri Lanka</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"The personalized study planner is genius. It adapts to my schedule and reminds me exactly what to study. My GPA went from 3.2 to 3.8 in one semester."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">NK</div>
+          <div>
+            <div class="testimonial-name">Nimesha Karunaratne</div>
+            <div class="testimonial-role">Business Management, NSBM</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-3">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"I was struggling with mathematics until I started using SmartStudy AI. The step-by-step explanations and practice quizzes made everything click instantly."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">RM</div>
+          <div>
+            <div class="testimonial-name">Ravidu Mendis</div>
+            <div class="testimonial-role">Engineering, University of Moratuwa</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA SECTION ═════════════════════════════════════════════ -->
+<section class="section-py cta-section">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <div class="section-tag" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);color:rgba(255,255,255,.9);margin-bottom:24px;">
+        Ready to Start?
+      </div>
+      <h2 class="cta-title">
+        Your smarter study journey<br />begins today
+      </h2>
+      <p class="cta-subtitle">
+        Join over 15,000 students already using SmartStudy AI to study smarter, achieve more, and stress less.
+      </p>
+      <div class="cta-actions">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfuFZ5UdF0YpDyvMUktOPwowwC7ZbtonsK47sfW70V6HXu8rQ/viewform?usp=dialog" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-lg">Get Student Discount →</a>
+        <a href="pricing.html" class="btn btn-outline-white btn-lg">View Pricing Plans</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="nav__logo" style="color:white;">
+          <div class="nav__logo-icon">🧠</div>
+          SmartStudy<span style="background:linear-gradient(135deg,var(--clr-purple-300),var(--clr-accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">AI</span>
+        </a>
+        <p class="footer__brand-desc">
+          Empowering students with AI-driven learning tools that adapt to your unique needs. Built for academic excellence.
+        </p>
+        <div class="footer__social">
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Twitter">𝕏</a>
+          <a href="https://lk.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">in</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">📷</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Pages</div>
+        <div class="footer__links">
+          <a href="index.html">Home</a>
+          <a href="features.html">Features</a>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Resources</div>
+        <div class="footer__links">
+          <a href="https://www.restorationhope.net/blog?gad_source=1&gad_campaignid=22654647057&gbraid=0AAAAAB3C1VVCShKjt32rnHMgH0hyaTfsV&gclid=Cj0KCQiAk6rNBhCxARIsAN5mQLuxzwXx4abtOYsslKzL-7it-gVX1XCjRYu9UKlyXtNBaruCeS5JnrcaAiqwEALw_wcB" target="_blank" rel="noopener noreferrer">Blog</a>
+          <a href="https://www.coursera.org/in/articles/study-habits?utm_medium=sem&utm_source=gg&utm_campaign=b2c_apac_x_multi_ftcof_career-academy_cx_dr_bau_gg_pmax_gc_s2-v2_all_m_hyb_25-08_desktop&campaignid=22914406262&adgroupid=&device=c&keyword=&matchtype=&network=x&devicemodel=&creativeid=&assetgroupid=6603288642&targetid=&extensionid=&placement=&gad_source=1&gad_campaignid=22918548145&gbraid=0AAAAADdKX6bJq2gdAyQ6EhnCXM7-skEqu&gclid=Cj0KCQiAk6rNBhCxARIsAN5mQLslegXT8gJos9cR6_B2E8eZzjDLtpDn6DCZRj4yOD3pj_9l_ySWjksaAqRtEALw_wcB" target="_blank" rel="noopener noreferrer">Study Tips</a>
+          <a href="https://en.wikipedia.org/wiki/Documentation" target="_blank" rel="noopener noreferrer">Documentation</a>
+          <a href="https://aistudio.google.com/welcome?utm_source=google&utm_medium=cpc&utm_campaign=Cloud-SS-DR-AIS-FY26-global-gsem-1713578&utm_content=text-ad&utm_term=KW_ai%20api&gad_source=1&gad_campaignid=23417416052&gbraid=0AAAAACn9t65V4E3yZxX2u9xc38O0gjsm1&gclid=Cj0KCQiAk6rNBhCxARIsAN5mQLuuKOX1sQGxhqaQm5ZRhOhnSGyeHC0w2ttMPby3Wg15gWqepoj7UD0aAiJVEALw_wcB" target="_blank" rel="noopener noreferrer">API Access</a>
+          <a href="https://www.accio.com/c/lf3t89u3ignh81w1yqki?src=p_GoogleSearch_web" target="_blank" rel="noopener noreferrer">Affiliates</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Company</div>
+        <div class="footer__links">
+          <a href="contact.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html">Careers</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2025 SmartStudy AI · Mihili Gunathilaka · All rights reserved.</span>
+      <div class="footer__bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to top -->
+<button class="scroll-top" aria-label="Scroll to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>

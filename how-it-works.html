@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How It Works — SmartStudy AI</title>
+  <meta name="description" content="See how SmartStudy AI helps you study smarter in just 4 simple steps. Sign up, set goals, study with AI, and track your progress." />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    .process-section { background: var(--clr-surface); }
+
+    .process-timeline {
+      position: relative;
+      max-width: 860px;
+      margin: 60px auto 0;
+    }
+
+    .process-timeline::before {
+      content: '';
+      position: absolute;
+      left: 56px;
+      top: 0; bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--clr-purple-200), var(--clr-purple-400), var(--clr-purple-200));
+    }
+
+    .process-step {
+      display: flex;
+      gap: 36px;
+      align-items: flex-start;
+      margin-bottom: 56px;
+      position: relative;
+    }
+
+    .process-step:last-child { margin-bottom: 0; }
+
+    .process-num {
+      width: 56px; height: 56px;
+      background: var(--clr-surface);
+      border: 2px solid var(--clr-border);
+      border-radius: var(--radius-full);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--clr-text-muted);
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+      transition: var(--transition);
+    }
+
+    .process-step:hover .process-num {
+      background: linear-gradient(135deg, var(--clr-purple-500), var(--clr-accent));
+      border-color: transparent;
+      color: white;
+      box-shadow: var(--shadow-glow);
+    }
+
+    .process-content {
+      flex: 1;
+      background: var(--clr-bg);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-lg);
+      padding: 28px 32px;
+      transition: var(--transition);
+    }
+
+    .process-step:hover .process-content {
+      border-color: var(--clr-purple-200);
+      box-shadow: var(--shadow-md);
+    }
+
+    .process-title {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--clr-text-primary);
+    }
+
+    .process-desc {
+      font-size: .92rem;
+      color: var(--clr-text-secondary);
+      line-height: 1.7;
+    }
+
+    .process-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .process-tag {
+      background: var(--clr-purple-50);
+      border: 1px solid var(--clr-purple-100);
+      color: var(--clr-purple-600);
+      font-size: .75rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: var(--radius-full);
+    }
+
+    .tech-stack { background: var(--clr-surface-2); }
+
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 60px;
+    }
+
+    .tech-card {
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-lg);
+      padding: 28px 20px;
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .tech-card:hover {
+      border-color: var(--clr-purple-200);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .tech-icon {
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .tech-name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: .95rem;
+      color: var(--clr-text-primary);
+      margin-bottom: 6px;
+    }
+
+    .tech-desc {
+      font-size: .8rem;
+      color: var(--clr-text-muted);
+      line-height: 1.5;
+    }
+
+    @media (max-width: 768px) {
+      .process-timeline::before { display: none; }
+      .tech-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">
+      <div class="nav__logo-icon">🧠</div>
+      SmartStudy<span class="text-gradient">AI</span>
+    </a>
+    <div class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav__cta">
+      <a href="pricing.html" class="btn btn-secondary btn-sm">View Plans</a>
+      <a href="contact.html" class="btn btn-primary btn-sm">Contact Us →</a>
+    </div>
+    <div class="nav__hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="features.html">Features</a>
+  <a href="how-it-works.html">How It Works</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-cta">
+    <a href="pricing.html" class="btn btn-secondary" style="justify-content:center">View Plans</a>
+    <a href="contact.html" class="btn btn-primary" style="justify-content:center">Contact Us →</a>
+  </div>
+</div>
+
+<header class="page-header">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>How It Works</span>
+    </div>
+    <div class="section-tag">Simple Process</div>
+    <h1 class="section-title">From Sign-Up to<br /><span class="text-gradient">Top of Your Class</span></h1>
+    <p class="section-subtitle">Get started in minutes and see results within days. Here's exactly how SmartStudy AI works for you.</p>
+  </div>
+</header>
+
+<!-- ══ QUICK STEPS ════════════════════════════════════════════ -->
+<section class="section-py">
+  <div class="container">
+    <div class="steps-container" style="max-width:900px;margin:0 auto;">
+      <div class="step reveal reveal-delay-1">
+        <div class="step__number">1</div>
+        <h3 class="step__title">Create Your Account</h3>
+        <p class="step__desc">Sign up in 30 seconds. No credit card needed. Tell us your level, subjects, and goals.</p>
+      </div>
+      <div class="step reveal reveal-delay-2">
+        <div class="step__number">2</div>
+        <h3 class="step__title">AI Builds Your Plan</h3>
+        <p class="step__desc">Our AI analyzes your profile and creates a personalized study roadmap tailored to your schedule.</p>
+      </div>
+      <div class="step reveal reveal-delay-3">
+        <div class="step__number">3</div>
+        <h3 class="step__title">Study &amp; Get Results</h3>
+        <p class="step__desc">Use AI tutoring, flashcards, and quizzes. Track your improvement in real time with smart analytics.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ DETAILED PROCESS ═══════════════════════════════════════ -->
+<section class="section-py process-section">
+  <div class="container">
+    <div style="text-align:center;" class="reveal">
+      <div class="section-tag">Step by Step</div>
+      <h2 class="section-title">Your journey to<br /><span class="text-gradient">academic excellence</span></h2>
+    </div>
+
+    <div class="process-timeline">
+      <div class="process-step reveal">
+        <div class="process-num">01</div>
+        <div class="process-content">
+          <h3 class="process-title">🚀 Sign Up &amp; Set Your Profile</h3>
+          <p class="process-desc">Create your free account and complete a quick onboarding quiz. Tell us your academic level, the subjects you're studying, your exam dates, and how many hours per day you can dedicate to studying. This takes less than 3 minutes.</p>
+          <div class="process-tags">
+            <span class="process-tag">Free to start</span>
+            <span class="process-tag">3 min setup</span>
+            <span class="process-tag">No credit card</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-step reveal">
+        <div class="process-num">02</div>
+        <div class="process-content">
+          <h3 class="process-title">🤖 AI Creates Your Personalized Plan</h3>
+          <p class="process-desc">Our intelligent planning engine analyzes your goals, available time, and exam schedule to generate a custom study roadmap. It prioritizes topics based on difficulty and exam weight, then builds a day-by-day schedule that fits your life.</p>
+          <div class="process-tags">
+            <span class="process-tag">AI-generated</span>
+            <span class="process-tag">Adaptive schedule</span>
+            <span class="process-tag">Exam-optimized</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-step reveal">
+        <div class="process-num">03</div>
+        <div class="process-content">
+          <h3 class="process-title">📚 Study with AI-Powered Tools</h3>
+          <p class="process-desc">Use the full suite of SmartStudy AI tools: chat with your AI tutor for instant explanations, review AI-generated flashcards using spaced repetition, practice with adaptive quizzes, and get your essays reviewed in seconds.</p>
+          <div class="process-tags">
+            <span class="process-tag">AI Tutor</span>
+            <span class="process-tag">Flashcards</span>
+            <span class="process-tag">Quizzes</span>
+            <span class="process-tag">Essay Help</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-step reveal">
+        <div class="process-num">04</div>
+        <div class="process-content">
+          <h3 class="process-title">📊 Track Progress &amp; Adapt</h3>
+          <p class="process-desc">Your analytics dashboard updates in real time. See which topics you've mastered and which need more attention. The AI continuously adapts your study plan based on your performance data, ensuring you're always studying the right things.</p>
+          <div class="process-tags">
+            <span class="process-tag">Real-time analytics</span>
+            <span class="process-tag">Progress tracking</span>
+            <span class="process-tag">Auto-adapts</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-step reveal">
+        <div class="process-num">05</div>
+        <div class="process-content">
+          <h3 class="process-title">🏆 Ace Your Exams</h3>
+          <p class="process-desc">Walk into your exams with confidence. Students using SmartStudy AI report an average 23% grade improvement within their first month. Your AI tutor has prepared you thoroughly, and your analytics show you're ready.</p>
+          <div class="process-tags">
+            <span class="process-tag">94% improvement rate</span>
+            <span class="process-tag">Exam-ready</span>
+            <span class="process-tag">Confidence boost</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TECH STACK ══════════════════════════════════════════════ -->
+<section class="section-py tech-stack">
+  <div class="container">
+    <div style="text-align:center;" class="reveal">
+      <div class="section-tag">Powered By</div>
+      <h2 class="section-title">Built on cutting-edge<br /><span class="text-gradient">AI technology</span></h2>
+      <p class="section-subtitle" style="margin:16px auto 0;">We use the most advanced AI models and learning science to power every feature.</p>
+    </div>
+
+    <div class="tech-grid">
+      <div class="tech-card reveal reveal-delay-1">
+        <div class="tech-icon">🧠</div>
+        <div class="tech-name">Large Language Models</div>
+        <div class="tech-desc">GPT-4 class models power our AI tutor for deep, nuanced explanations</div>
+      </div>
+      <div class="tech-card reveal reveal-delay-2">
+        <div class="tech-icon">🔬</div>
+        <div class="tech-name">Spaced Repetition</div>
+        <div class="tech-desc">SM-2 algorithm ensures you review material at the perfect memory intervals</div>
+      </div>
+      <div class="tech-card reveal reveal-delay-3">
+        <div class="tech-icon">📡</div>
+        <div class="tech-name">Real-Time Analysis</div>
+        <div class="tech-desc">Live performance tracking updates your study plan as you learn</div>
+      </div>
+      <div class="tech-card reveal reveal-delay-4">
+        <div class="tech-icon">🔒</div>
+        <div class="tech-name">Secure &amp; Private</div>
+        <div class="tech-desc">All data is encrypted end-to-end. Your study sessions are completely private</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section-py">
+  <div class="container">
+    <div style="text-align:center;" class="reveal">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-title">Frequently asked <span class="text-gradient">questions</span></h2>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          How long does it take to see results?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Most students report noticeable improvement within 2–3 weeks of consistent use. Our data shows an average 23% grade improvement within the first month. Results depend on consistency — students who follow their AI-generated study plan 5+ days per week see the best outcomes.</div>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Do I need any special equipment or software?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">No — SmartStudy AI is 100% web-based and works on any device with a modern browser. A smartphone, tablet, or laptop is all you need. We also have a mobile app available for iOS and Android for offline study sessions.</div>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Is SmartStudy AI suitable for university-level studies?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Absolutely. SmartStudy AI supports O/L, A/L, undergraduate, and postgraduate level content. Our AI tutor is trained on advanced academic material across engineering, medicine, business, law, and more. Many IIT and university students are already using it successfully.</div>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Can I use SmartStudy AI for multiple subjects at once?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Yes! You can add as many subjects as you need. The AI study planner will intelligently balance your time across all subjects, prioritizing based on exam dates and your current performance in each subject.</div>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Is my data safe and private?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Your privacy is our priority. All data is encrypted using AES-256 at rest and TLS 1.3 in transit. We never share your data with third parties. You can request full deletion of your data at any time from your account settings.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section-py cta-section">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <h2 class="cta-title">Start your journey today</h2>
+      <p class="cta-subtitle">It takes 3 minutes to set up. Your personalized AI study plan awaits.</p>
+      <div class="cta-actions">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfuFZ5UdF0YpDyvMUktOPwowwC7ZbtonsK47sfW70V6HXu8rQ/viewform?usp=dialog" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-lg">Get Student Discount →</a>
+        <a href="pricing.html" class="btn btn-outline-white btn-lg">View Pricing</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="nav__logo" style="color:white;">
+          <div class="nav__logo-icon">🧠</div>
+          SmartStudy<span style="background:linear-gradient(135deg,var(--clr-purple-300),var(--clr-accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">AI</span>
+        </a>
+        <p class="footer__brand-desc">
+          Empowering students with AI-driven learning tools that adapt to your unique needs. Built for academic excellence.
+        </p>
+        <div class="footer__social">
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Twitter">𝕏</a>
+          <a href="https://lk.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">in</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">📷</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Pages</div>
+        <div class="footer__links">
+          <a href="index.html">Home</a>
+          <a href="features.html">Features</a>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Resources</div>
+        <div class="footer__links">
+          <a href="https://www.restorationhope.net/blog?gad_source=1&gad_campaignid=22654647057&gbraid=0AAAAAB3C1VVCShKjt32rnHMgH0hyaTfsV&gclid=Cj0KCQiAk6rNBhCxARIsAN5mQLuxzwXx4abtOYsslKzL-7it-gVX1XCjRYu9UKlyXtNBaruCeS5JnrcaAiqwEALw_wcB" target="_blank" rel="noopener noreferrer">Blog</a>
+          <a href="https://www.coursera.org/in/articles/study-habits?utm_medium=sem&utm_source=gg&utm_campaign=b2c_apac_x_multi_ftcof_career-academy_cx_dr_bau_gg_pmax_gc_s2-v2_all_m_hyb_25-08_desktop&campaignid=22914406262&adgroupid=&device=c&keyword=&matchtype=&network=x&devicemodel=&creativeid=&assetgroupid=6603288642&targetid=&extensionid=&placement=&gad_source=1&gad_campaignid=22918548145&gbraid=0AAAAADdKX6bJq2gdAyQ6EhnCXM7-skEqu&gclid=Cj0KCQiAk6rNBhCxARIsAN5mQLslegXT8gJos9cR6_B2E8eZzjDLtpDn6DCZRj4yOD3pj_9l_ySWjksaAqRtEALw_wcB" target="_blank" rel="noopener noreferrer">Study Tips</a>
+          <a href="https://en.wikipedia.org/wiki/Documentation" target="_blank" rel="noopener noreferrer">Documentation</a>
+          <a href="https://aistudio.google.com/welcome?utm_source=google&utm_medium=cpc&utm_campaign=Cloud-SS-DR-AIS-FY26-global-gsem-1713578&utm_content=text-ad&utm_term=KW_ai%20api&gad_source=1&gad_campaignid=23417416052&gbraid=0AAAAACn9t65V4E3yZxX2u9xc38O0gjsm1&gclid=Cj0KCQiAk6rNBhCxARIsAN5mQLuuKOX1sQGxhqaQm5ZRhOhnSGyeHC0w2ttMPby3Wg15gWqepoj7UD0aAiJVEALw_wcB" target="_blank" rel="noopener noreferrer">API Access</a>
+          <a href="https://www.accio.com/c/lf3t89u3ignh81w1yqki?src=p_GoogleSearch_web" target="_blank" rel="noopener noreferrer">Affiliates</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__col-title">Company</div>
+        <div class="footer__links">
+          <a href="contact.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html">Careers</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2025 SmartStudy AI · Mihili Gunathilaka · All rights reserved.</span>
+      <div class="footer__bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
